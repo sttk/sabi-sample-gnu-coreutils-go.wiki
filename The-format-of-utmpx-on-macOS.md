@@ -29,29 +29,29 @@ This file is located at `/var/run/utmpx` on macOS.
 
 The file header of `utmpx` file consists of following fields:
 
-| Offset  | Size  | Value          | Description  |
-|:--------|:------|:---------------|:-------------|
-| `0`     | `10`  | `"utmpx-1.00"` | Signature    |
-| `10`    | `286` | -              | Unknown      |
-| `296`   | `2`   | `10` (`uint16`)| [Type of login](#type-of-login) |
-| `298`   | `330` | -              | Unknown      | 
+| Offset | Size | Value          | Description  |
+|:-------|:-----|:---------------|:-------------|
+| 0      | 10   | `"utmpx-1.00"` | Signature    |
+| 10     | 286  | -              | Unknown      |
+| 296    | 2    | 10 (uint16)    | [Type of login](#type-of-login) |
+| 298    | 330  | -              | Unknown      | 
 
 ### Record
 
 Each record of `utmpx` file consists of following fields:
 
-| Offset  | Size  | Value          | Description  |
-|:--------|:------|:---------------|:-------------|
-| `0`     | `256` | (`string`)     | User name    |
-| `256`   | `4`   | (`uint32`)     | Terminal ID  |
-| `260`   | `32`  | (`string`)     | Terminal name |
-| `292`   | `4`   | (`uint32`)     | Process ID (PID) |
-| `296`   | `2`   | (`uint16`)     | [Type of login](#type-of-login) |
-| `298`   | `2`   | (`uint16`)     | Unknown      |
-| `300`   | `4`   | (`int32`)      | Timestamp    |
-| `304`   | `4`   | (`int32`)      | Microseconds |
-| `308`   | `256` | (`string`)     | Host name    |
-| `564`   | `64`  | -              | Unknown      |
+| Offset | Size | Value        | Description  |
+|:-------|:-----|:-------------|:-------------|
+| 0      | 256  | (string)     | User name    |
+| 256    | 4    | (uint32)     | Terminal ID  |
+| 260    | 32   | (string)     | Terminal name |
+| 292    | 4    | (uint32)     | Process ID (PID) |
+| 296    | 2    | (uint16)     | [Type of login](#type-of-login) |
+| 298    | 2    | (uint16)     | Unknown      |
+| 300    | 4    | (int32)      | Timestamp    |
+| 304    | 4    | (int32)      | Microseconds |
+| 308    | 256  | (string)     | Host name    |
+| 564    | 64   | -            | Unknown      |
 
 ## Meaning of data 
 
